@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Sarveshwaran T">
+  <defs>
+    <linearGradient id="fa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a00"/>
+      <stop offset="1" stop-color="#ffb02e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#09090b"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <rect x="6" y="6" width="52" height="52" rx="10" fill="url(#fa)" fill-opacity=".12"/>
+  <g stroke="url(#fa)" stroke-width="3.2" stroke-linecap="round">
+    <path d="M14 44v-8"/>
+    <path d="M24 44v-14"/>
+    <path d="M34 44v-20"/>
+    <path d="M44 44v-27"/>
+    <path d="M52 44v-33" stroke-opacity=".35"/>
+  </g>
+  <path d="M10 44h44" stroke="#ffffff" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

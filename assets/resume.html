@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarveshwaran T — Résumé</title>
+<meta name="description" content="Résumé of Sarveshwaran T, data analytics student: Python, SQL, Excel, Power BI.">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#F5F3EE; --white:#FFFFFF; --ink:#171717; --muted:#777;
+  --orange:#E66B25; --rule:#E7E4DE; --rule-strong:rgba(23,23,23,.18);
+  --sans:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Instrument Serif","Iowan Old Style",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+body{
+  background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:14px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  padding:clamp(20px,3.4vw,40px) clamp(14px,3vw,28px) 56px;
+}
+a{color:inherit;text-decoration:none}
+.sheet{
+  width:100%;max-width:860px;margin:0 auto;padding:clamp(26px,4.2vw,52px);
+  border:1px solid var(--rule-strong);background:var(--white);
+  box-shadow:0 30px 70px -58px rgba(23,23,23,.7);
+}
+header{border-bottom:1px solid var(--rule);padding-bottom:22px;margin-bottom:26px}
+.mark{
+  display:inline-grid;place-items:center;width:40px;height:40px;
+  background:var(--orange);color:var(--paper);
+  font-family:var(--sans);font-weight:800;font-size:15px;letter-spacing:-.03em;
+  margin-bottom:16px;
+}
+h1{
+  font-family:var(--sans);font-size:clamp(30px,5vw,44px);font-weight:900;
+  letter-spacing:-.045em;line-height:.98;text-transform:uppercase;
+}
+.role{
+  margin-top:10px;color:var(--orange);font-family:var(--mono);
+  font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
+}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;color:var(--muted);font-size:12.5px}
+.meta a{border-bottom:1px solid rgba(230,107,37,.45);padding-bottom:1px}
+.meta a:hover{color:var(--orange)}
+h2{
+  display:flex;align-items:center;gap:12px;margin:30px 0 14px;
+  font-family:var(--mono);font-size:9.5px;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--orange);
+}
+h2::after{content:"";flex:1;height:1px;background:var(--rule)}
+p{color:#454340}
+.lead{color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.55;letter-spacing:.005em}
+.entry{display:grid;grid-template-columns:112px minmax(0,1fr);gap:6px 20px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.entry:last-child{border-bottom:none}
+.when{color:var(--muted);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;padding-top:4px;white-space:nowrap}
+.entry b{display:block;font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:-.02em}
+.entry span{display:block;color:#5c5955;font-size:13px}
+ul{list-style:none;padding:0;display:grid;gap:7px;margin-top:8px}
+li{position:relative;padding-left:16px;color:#454340;font-size:13px;line-height:1.62}
+li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--orange)}
+strong{color:var(--ink);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+.skill{padding:12px 14px;border:1px solid var(--rule);background:var(--paper)}
+.skill b{display:block;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:-.01em}
+.skill span{display:block;margin-top:4px;color:var(--muted);font-size:11.5px;line-height:1.55}
+.figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:16px;border:1px solid var(--rule)}
+.fig{padding:13px 14px;border-right:1px solid var(--rule)}
+.fig:last-child{border-right:none}
+.fig b{display:block;font-family:var(--sans);font-size:19px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.fig span{display:block;margin-top:3px;color:var(--muted);font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase}
+.note{margin-top:28px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:11px;line-height:1.6}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;justify-content:center}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 20px;
+  font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  border:1px solid var(--rule-strong);background:transparent;color:var(--ink);
+  transition:background .25s ease,color .25s ease,border-color .25s ease;
+}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn--p{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn--p:hover{background:var(--orange);border-color:var(--orange);color:var(--paper)}
+@media (max-width:620px){
+  .entry{grid-template-columns:1fr;gap:2px}
+  .when{padding-top:0}
+  .skills{grid-template-columns:1fr}
+  .figures{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fig{border-bottom:1px solid var(--rule)}
+  .fig:nth-child(2n){border-right:none}
+  .fig:nth-last-child(-n+2){border-bottom:none}
+}
+@media print{
+  @page{margin:14mm}
+  html,body{background:#fff;color:#000;padding:0}
+  .sheet{border:none;box-shadow:none;background:#fff;max-width:none;padding:0}
+  .mark{background:#000;color:#fff}
+  .role,h2{color:#000}
+  p,.entry span,li,.skill span,.when,.note{color:#333}
+  .lead{color:#000}
+  .meta a{border-bottom:none}
+  .skill,.fig{border-color:#ccc;background:#fff}
+  .figures{border-color:#ccc}
+  .tools{display:none}
+  li::before{background:#000}
+}
+</style>
+</head>
+<body>
+
+<main class="sheet">
+  <header>
+    <div class="mark" aria-hidden="true">ST</div>
+    <h1>Sarveshwaran T</h1>
+    <p class="role">Data analyst — student</p>
+    <div class="meta">
+      <span>sarveshwarann31@gmail.com</span>
+      <a href="https://www.linkedin.com/in/sarveshwaran31">linkedin.com/in/sarveshwaran31</a>
+      <a href="https://github.com/sarveshwarann31">github.com/sarveshwarann31</a>
+      <span>Tamil Nadu, India</span>
+    </div>
+  </header>
+
+  <h2>Profile</h2>
+  <p class="lead">
+    Data analytics student working with structured sales data: cleaning and preprocessing, exploratory
+    analysis, and dashboards that answer a specific business question.
+  </p>
+  <p style="margin-top:10px">
+    Recent project analysed two years of Amazon store orders and found a 77% rise in sales sitting on
+    top of a margin that fell from 14.5% to 9.3%.
+  </p>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <span class="when">2024 — 2027</span>
+    <div>
+      <b>B.Sc. Computer Science</b>
+      <span>Srimad Andavan Arts and Science College, Tamil Nadu. Databases, programming and statistics.</span>
+    </div>
+  </div>
+
+  <h2>Project</h2>
+  <div class="entry">
+    <span class="when">2024 — 2025</span>
+    <div>
+      <b>Amazon Store Sales Analysis</b>
+      <span>Python · Pandas · Chart.js — 5,900 records, 2019–2020</span>
+      <ul>
+        <li>Cleaned mixed date formats, duplicate order IDs and inconsistent region labels across 5,900 line records.</li>
+        <li>Derived margin and return flags, then grouped by month, category, region and state.</li>
+        <li><strong>Found sales up 77% in 2020 while margin fell 14.5% → 9.3%,</strong> and identified three loss-making states at healthy order volume.</li>
+        <li>Built the dashboard around that single tension instead of a wall of charts.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="figures">
+    <div class="fig"><b>$1.57M</b><span>Total sales</span></div>
+    <div class="fig"><b>$175K</b><span>Profit</span></div>
+    <div class="fig"><b>11.2%</b><span>Margin</span></div>
+    <div class="fig"><b>3,003</b><span>Orders</span></div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill"><b>Programming &amp; analysis</b><span>Python, Pandas, NumPy, statistics, data cleaning</span></div>
+    <div class="skill"><b>Databases</b><span>SQL, MySQL, joins, grouping, data manipulation</span></div>
+    <div class="skill"><b>Business intelligence</b><span>Power BI, Microsoft Excel, KPI reporting, pivot tables</span></div>
+    <div class="skill"><b>Visualisation &amp; web</b><span>Chart.js, dashboards, data storytelling, HTML, CSS, JavaScript</span></div>
+  </div>
+
+  <h2>Availability</h2>
+  <div class="entry">
+    <span class="when">Now</span>
+    <div>
+      <b>Open to a data analytics internship</b>
+      <span>Part-time or full-time, remote or in Tamil Nadu. English and Tamil.</span>
+    </div>
+  </div>
+
+  <p class="note">
+    Figures above come from the cleaned order table used in the project. No certifications or
+    employment history are listed because none are held yet.
+  </p>
+
+  <div class="tools">
+    <a class="btn btn--p" href="javascript:window.print()">Print / save as PDF</a>
+    <a class="btn" href="../index.html">Back to portfolio</a>
+  </div>
+</main>
+
+</body>
+</html>

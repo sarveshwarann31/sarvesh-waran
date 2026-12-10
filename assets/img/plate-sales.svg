@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 624" width="960" height="624" role="img" aria-labelledby="sTitle sDesc">
+  <title id="sTitle">Illustrative sample chart for a planned sales analysis</title>
+  <desc id="sDesc">A sample target-versus-actual chart using placeholder quarterly percentages, marked as illustrative and not yet analysed.</desc>
+
+  <rect width="960" height="624" fill="#FFFFFF"/>
+
+  <g stroke="#171717" stroke-opacity=".05" stroke-width="1">
+    <path d="M0 78h960M0 156h960M0 234h960M0 312h960M0 390h960M0 468h960M0 546h960"/>
+  </g>
+
+  <g font-family="IBM Plex Mono, monospace" fill="#777777">
+    <text x="40" y="46" font-size="11" letter-spacing="2.6">PLATE 02</text>
+    <text x="920" y="46" font-size="11" letter-spacing="2.6" text-anchor="end">ILLUSTRATIVE SAMPLE</text>
+  </g>
+  <line x1="40" y1="60" x2="920" y2="60" stroke="#171717" stroke-opacity=".18"/>
+
+  <!-- scale guide -->
+  <g font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing="1.5" fill="#a8a49c">
+    <text x="150" y="151">% OF TARGET</text>
+  </g>
+  <rect x="742" y="141" width="10" height="10" fill="#E7E4DE" stroke="#171717" stroke-opacity=".22" stroke-width="1"/>
+  <text x="759" y="150" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing="1.2" fill="#777777">TARGET</text>
+  <rect x="836" y="141" width="10" height="10" fill="#171717"/>
+  <text x="853" y="150" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing="1.2" fill="#777777">ACTUAL</text>
+
+  <!-- y grid and baseline -->
+  <g stroke="#171717" stroke-opacity=".13" stroke-width="1">
+    <path d="M150 430H900M150 370H900M150 310H900M150 250H900M150 190H900"/>
+  </g>
+  <line x1="150" y1="490" x2="900" y2="490" stroke="#171717" stroke-opacity=".45"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1.2" fill="#8a867e" text-anchor="end">
+    <text x="138" y="493">0</text>
+    <text x="138" y="373">50</text>
+    <text x="138" y="253">100</text>
+    <text x="138" y="193">125</text>
+  </g>
+
+  <!-- Q1 -->
+  <rect x="182" y="250" width="62" height="240" fill="#E7E4DE" stroke="#171717" stroke-opacity=".22" stroke-width="1"/>
+  <rect x="256" y="283" width="62" height="207" fill="#171717"/>
+  <text x="287" y="273" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12.5" letter-spacing=".6" fill="#171717">86%</text>
+
+  <!-- Q2 -->
+  <rect x="372" y="250" width="62" height="240" fill="#E7E4DE" stroke="#171717" stroke-opacity=".22" stroke-width="1"/>
+  <rect x="446" y="240" width="62" height="250" fill="#171717"/>
+  <text x="477" y="230" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12.5" letter-spacing=".6" fill="#171717">104%</text>
+
+  <!-- Q3 -->
+  <rect x="562" y="250" width="62" height="240" fill="#E7E4DE" stroke="#171717" stroke-opacity=".22" stroke-width="1"/>
+  <rect x="636" y="257" width="62" height="233" fill="#171717"/>
+  <text x="667" y="247" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12.5" letter-spacing=".6" fill="#171717">97%</text>
+
+  <!-- Q4 -->
+  <rect x="752" y="250" width="62" height="240" fill="#E7E4DE" stroke="#171717" stroke-opacity=".22" stroke-width="1"/>
+  <rect x="826" y="221" width="62" height="269" fill="#E66B25"/>
+  <text x="857" y="211" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12.5" letter-spacing=".6" fill="#E66B25">112%</text>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1.6" fill="#777777" text-anchor="middle">
+    <text x="250" y="516">Q1</text>
+    <text x="440" y="516">Q2</text>
+    <text x="630" y="516">Q3</text>
+    <text x="820" y="516">Q4</text>
+  </g>
+
+  <g font-family="Archivo, Helvetica, Arial, sans-serif" fill="#171717" font-size="14" font-weight="700" letter-spacing="1.2">
+    <text x="40" y="574">TARGET VS. ACTUAL</text>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" fill="#777777" font-size="9.5" letter-spacing="1.4">
+    <text x="920" y="574" text-anchor="end">SAMPLE FIGURES · NOT YET ANALYSED</text>
+  </g>
+  <line x1="40" y1="592" x2="920" y2="592" stroke="#171717" stroke-opacity=".14"/>
+</svg>

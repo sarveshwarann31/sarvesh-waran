@@ -1,0 +1,13 @@
+# Local scratch files (not part of the site)
+probe.html
+
+# Legacy build files from an earlier version — unused by the current site
+assets/styles.css
+assets/main.js
+assets/avatar.svg
+assets/analytics-illustration.svg
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini

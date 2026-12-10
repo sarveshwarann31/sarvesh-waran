@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amazon Store Sales Analysis — Sarveshwaran</title>
+<meta name="description" content="Case study dashboard for two years of Amazon store orders: $1.57M in sales, an 11.2% margin, and the three states losing money.">
+<meta name="author" content="Sarveshwaran T">
+<meta name="theme-color" content="#F5F3EE">
+<meta name="robots" content="noindex">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/editorial.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="grain">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="nav__brand" href="index.html" aria-label="Sarveshwaran, home">
+      SARVESHWARAN<sup>®</sup>
+      <span class="nav__role">DATA ANALYST</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Sections">
+      <a href="index.html#work">Selected Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav__right">
+      <a class="cv" href="assets/resume.html" download="Sarveshwaran-T-CV.html">
+        <span>Download CV</span> <i aria-hidden="true">↗</i>
+      </a>
+      <button class="burger" id="menuOpen" aria-label="Open menu" aria-expanded="false" aria-controls="sheet">
+        <i aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" data-open="false" role="dialog" aria-modal="true" aria-label="Menu">
+  <div>
+    <nav class="sheet__links" aria-label="Sections">
+      <a href="index.html#work"><small>03</small> Selected Work</a>
+      <a href="index.html#about"><small>01</small> About</a>
+      <a href="index.html#expertise"><small>02</small> Expertise</a>
+      <a href="index.html#stories"><small>04</small> Data Stories</a>
+      <a href="index.html#contact"><small>06</small> Contact</a>
+    </nav>
+  </div>
+  <div class="sheet__foot">
+    <a href="mailto:sarveshwarann31@gmail.com">sarveshwarann31@gmail.com</a>
+    <a href="assets/resume.html" download="Sarveshwaran-T-CV.html">Download CV ↗</a>
+    <button id="menuClose" style="justify-self:start;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:10px">Close ✕</button>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="dash-hero">
+    <div class="shell">
+
+      <p class="label" style="padding-bottom:clamp(20px,3vw,36px)">
+        <a href="index.html#work" style="border-bottom:1px solid var(--rule-strong);padding-bottom:3px">← Back to selected work</a>
+      </p>
+
+      <div class="dash-hero__grid">
+        <div class="dash-hero__lead">
+          <p class="label label--orange" style="margin-bottom:16px">Case study — 01 / Amazon store</p>
+          <h1 class="display" style="font-size:clamp(2.1rem,5.3vw,4.8rem)">Sales &amp; margin,<br>side by side<span style="color:var(--orange)">.</span></h1>
+
+          <p class="lead" style="max-width:56ch;margin-top:clamp(22px,3vw,34px)">
+            Every order the store recorded across two years, cleaned and grouped. Sales grew 77% while
+            margin fell 5.2 points — the dashboard is built around that single tension.
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:clamp(22px,3vw,30px)">
+            <a class="act act--solid" href="https://github.com/sarveshwarann31" target="_blank" rel="noopener noreferrer">View source <i aria-hidden="true">↗</i></a>
+            <a class="act" href="mailto:sarveshwarann31@gmail.com">Ask about the data <i aria-hidden="true">↗</i></a>
+          </div>
+        </div>
+
+        <figure class="chart hero-figure">
+          <div class="hero-figure__head">
+            <span>Sales by year</span>
+            <span>USD</span>
+          </div>
+
+          <svg viewBox="0 0 360 260" role="img" aria-labelledby="cht chd">
+            <title id="cht">Sales by year</title>
+            <desc id="chd">889 thousand dollars in 2019 and 1.57 million dollars in 2020, a 77 percent increase. Margin fell from 14.5 percent to 9.3 percent.</desc>
+
+            <line class="grid grid--base" x1="40" y1="200" x2="320" y2="200"/>
+
+            <rect class="bar bar--muted" x="75" y="111" width="75" height="89"/>
+            <rect class="bar" x="210" y="42" width="75" height="158"/>
+
+            <text class="value" x="112" y="101" text-anchor="middle">$889K</text>
+            <text class="value" x="248" y="32" text-anchor="middle">$1.57M</text>
+
+            <text class="axis" x="112" y="222" text-anchor="middle">2019</text>
+            <text class="axis" x="248" y="222" text-anchor="middle">2020</text>
+            <text class="note" x="112" y="242" text-anchor="middle">14.5% margin</text>
+            <text class="note" x="248" y="242" text-anchor="middle" fill="#E66B25">9.3% margin</text>
+          </svg>
+
+          <dl class="hero-figure__meta">
+            <div><dt>Dataset</dt><dd>5,900 records</dd></div>
+            <div><dt>Period</dt><dd>2019 – 2020</dd></div>
+            <div><dt>Tools</dt><dd>Python · Pandas</dd></div>
+          </dl>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="shell">
+    <div class="dash-grid">
+
+      <div class="kpi-row">
+        <div class="kpi-cell">
+          <span class="label">Total sales</span>
+          <b>$1.57M</b>
+          <small class="up">▲ 77% vs 2019</small>
+        </div>
+        <div class="kpi-cell">
+          <span class="label">Profit</span>
+          <b>$175K</b>
+          <small>Across two years</small>
+        </div>
+        <div class="kpi-cell">
+          <span class="label">Margin</span>
+          <b>11.2%</b>
+          <small class="down">▼ 5.2 pts vs 2019</small>
+        </div>
+        <div class="kpi-cell">
+          <span class="label">Orders</span>
+          <b>3,003</b>
+          <small>5,900 line items</small>
+        </div>
+      </div>
+
+      <article class="panel panel--wide">
+        <h2><em>Fig. 01</em> Two years, two directions <span>Indexed · 2019 = 100</span></h2>
+        <figure class="chart chart--slope">
+          <svg viewBox="0 0 1000 400" role="img" aria-labelledby="c1t c1d">
+            <title id="c1t">Sales and margin, indexed to 2019</title>
+            <desc id="c1d">Sales climb from an index of 100 in 2019 to 177 in 2020, a 77 percent rise. Margin falls from 100 to 64, ending at 9.3 percent, down 5.2 points.</desc>
+
+            <line class="grid" x1="190" y1="80" x2="690" y2="80"/>
+            <line class="grid" x1="190" y1="130" x2="690" y2="130"/>
+            <line class="grid" x1="190" y1="180" x2="690" y2="180"/>
+            <line class="grid" x1="190" y1="280" x2="690" y2="280"/>
+            <line class="grid" x1="190" y1="330" x2="690" y2="330"/>
+            <line class="grid grid--base" x1="190" y1="230" x2="690" y2="230" stroke-dasharray="3 6"/>
+
+            <line class="guide" x1="190" y1="50" x2="190" y2="344"/>
+            <line class="guide" x1="640" y1="50" x2="640" y2="344"/>
+
+            <text class="axis" x="172" y="134" text-anchor="end">150</text>
+            <text class="axis" x="172" y="234" text-anchor="end">100</text>
+            <text class="axis" x="172" y="334" text-anchor="end">50</text>
+
+            <line x1="190" y1="230" x2="640" y2="76" stroke="#E66B25" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="190" y1="230" x2="640" y2="302" stroke="#8f8b82" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+
+            <circle cx="190" cy="230" r="3.5" fill="#171717"/>
+            <circle cx="640" cy="76" r="5" fill="#E66B25"/>
+            <circle cx="640" cy="302" r="4.5" fill="#8f8b82"/>
+
+            <text class="series series--orange" x="666" y="54">SALES</text>
+            <text class="value value--big" x="666" y="84">$1.57M</text>
+            <text class="axis" x="666" y="104">+77% · 2020</text>
+
+            <text class="series" x="666" y="280">MARGIN</text>
+            <text class="value value--big" x="666" y="310">9.3%</text>
+            <text class="axis" x="666" y="330">−5.2 pts · 2020</text>
+
+            <text class="axis" x="190" y="372" text-anchor="middle">2019</text>
+            <text class="axis" x="640" y="372" text-anchor="middle">2020</text>
+          </svg>
+          <figcaption class="chart__note">
+            The two lines start together and end apart. Revenue grew 77% in a year while margin
+            dropped from 14.5% to 9.3% — more orders, less profit per dollar.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="panel panel--a">
+        <h2><em>Fig. 02</em> Profit by category <span>USD · 2019–2020</span></h2>
+        <figure class="chart">
+          <svg viewBox="0 0 520 350" role="img" aria-labelledby="c2t c2d">
+            <title id="c2t">Profit by product category</title>
+            <desc id="c2d">Technology earned 89 thousand dollars, Office Supplies 41 thousand, Furniture 21 thousand. Supplies lost 7 thousand.</desc>
+
+            <line class="grid" x1="44" y1="40" x2="500" y2="40"/>
+            <line class="grid" x1="44" y1="140" x2="500" y2="140"/>
+            <line class="grid grid--base" x1="44" y1="240" x2="500" y2="240"/>
+
+            <text class="axis" x="34" y="44" text-anchor="end">$100K</text>
+            <text class="axis" x="34" y="144" text-anchor="end">$50K</text>
+            <text class="axis" x="34" y="244" text-anchor="end">0</text>
+
+            <rect class="bar" x="62" y="62" width="64" height="178"/>
+            <rect class="bar bar--2" x="174" y="158" width="64" height="82"/>
+            <rect class="bar bar--3" x="286" y="198" width="64" height="42"/>
+            <rect class="bar bar--neg" x="398" y="240" width="64" height="14"/>
+
+            <text class="value" x="94" y="52" text-anchor="middle">$89K</text>
+            <text class="value" x="206" y="148" text-anchor="middle">$41K</text>
+            <text class="value" x="318" y="188" text-anchor="middle">$21K</text>
+            <text class="value value--neg" x="430" y="274" text-anchor="middle">−$7K</text>
+
+            <text class="cat" x="94" y="300" text-anchor="middle">TECHNOLOGY</text>
+            <text class="cat" x="206" y="300" text-anchor="middle">OFFICE</text>
+            <text class="cat" x="206" y="312" text-anchor="middle">SUPPLIES</text>
+            <text class="cat" x="318" y="300" text-anchor="middle">FURNITURE</text>
+            <text class="cat" x="430" y="300" text-anchor="middle">SUPPLIES</text>
+          </svg>
+          <figcaption class="chart__note">
+            Technology carries the profit; Supplies is the only category that loses money.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="panel panel--b">
+        <h2><em>Fig. 03</em> Sales and margin by region <span>2019–2020</span></h2>
+        <figure class="chart">
+          <svg viewBox="0 0 520 360" role="img" aria-labelledby="c3t c3d">
+            <title id="c3t">Sales and margin by region</title>
+            <desc id="c3d">East 612 thousand dollars at a 13.1 percent margin; West 478 thousand at 12.4 percent; Central 341 thousand at 8.7 percent; South 139 thousand at 6.2 percent.</desc>
+
+            <rect x="0" y="2" width="9" height="9" fill="#171717"/>
+            <text class="note" x="15" y="11">SALES</text>
+            <line x1="84" y1="7" x2="100" y2="7" stroke="#E66B25" stroke-width="3"/>
+            <text class="note" x="107" y="11">MARGIN %</text>
+
+            <text class="row-label" x="0" y="54">East</text>
+            <rect class="bar" x="90" y="40" width="330" height="18"/>
+            <text class="value" x="428" y="53">$612K</text>
+            <rect x="90" y="66" width="278" height="4" fill="#E66B25"/>
+            <text class="note" x="376" y="74">13.1%</text>
+
+            <text class="row-label" x="0" y="126">West</text>
+            <rect class="bar" x="90" y="112" width="258" height="18"/>
+            <text class="value" x="356" y="125">$478K</text>
+            <rect x="90" y="138" width="264" height="4" fill="#E66B25"/>
+            <text class="note" x="362" y="146">12.4%</text>
+
+            <text class="row-label" x="0" y="198">Central</text>
+            <rect class="bar" x="90" y="184" width="184" height="18"/>
+            <text class="value" x="282" y="197">$341K</text>
+            <rect x="90" y="210" width="185" height="4" fill="#E66B25"/>
+            <text class="note" x="283" y="218">8.7%</text>
+
+            <text class="row-label" x="0" y="270">South</text>
+            <rect class="bar" x="90" y="256" width="75" height="18"/>
+            <text class="value" x="173" y="269">$139K</text>
+            <rect x="90" y="282" width="132" height="4" fill="#E66B25"/>
+            <text class="note" x="230" y="290">6.2%</text>
+
+            <line class="tick" x1="90" y1="312" x2="430" y2="312"/>
+            <line class="tick" x1="90" y1="312" x2="90" y2="318"/>
+            <line class="tick" x1="252" y1="312" x2="252" y2="318"/>
+            <line class="tick" x1="413" y1="312" x2="413" y2="318"/>
+            <text class="axis" x="90" y="334" text-anchor="middle">0</text>
+            <text class="axis" x="252" y="334" text-anchor="middle">$300K</text>
+            <text class="axis" x="413" y="334" text-anchor="middle">$600K</text>
+          </svg>
+          <figcaption class="chart__note">
+            East and West earn above the national average; Central and South earn well below it
+            despite comparable order volume.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="panel panel--c">
+        <h2><em>Fig. 04</em> Sales share by region <span>Of $1.57M</span></h2>
+        <figure class="chart">
+          <div class="donut-wrap">
+            <svg viewBox="0 0 260 260" role="img" aria-labelledby="c4t c4d">
+              <title id="c4t">Regional share of total sales</title>
+              <desc id="c4d">East 39 percent, West 30 percent, Central 22 percent, South 9 percent of 1.57 million dollars.</desc>
+              <g transform="rotate(-90 130 130)" fill="none" stroke-width="34">
+                <circle cx="130" cy="130" r="92" stroke="#E66B25" stroke-dasharray="225.3 578.1" stroke-dashoffset="0"/>
+                <circle cx="130" cy="130" r="92" stroke="#171717" stroke-dasharray="176.0 578.1" stroke-dashoffset="-225.3"/>
+                <circle cx="130" cy="130" r="92" stroke="#928e85" stroke-dasharray="125.6 578.1" stroke-dashoffset="-401.3"/>
+                <circle cx="130" cy="130" r="92" stroke="#d5d1c7" stroke-dasharray="51.2 578.1" stroke-dashoffset="-526.9"/>
+              </g>
+              <text class="donut-value" x="130" y="134" text-anchor="middle">$1.57M</text>
+              <text class="donut-label" x="130" y="152" text-anchor="middle">TOTAL SALES</text>
+            </svg>
+            <ul class="donut-legend">
+              <li><i class="key--east" aria-hidden="true"></i><span>East</span><b>$612K</b><small>39%</small></li>
+              <li><i class="key--west" aria-hidden="true"></i><span>West</span><b>$478K</b><small>30%</small></li>
+              <li><i class="key--central" aria-hidden="true"></i><span>Central</span><b>$341K</b><small>22%</small></li>
+              <li><i class="key--south" aria-hidden="true"></i><span>South</span><b>$139K</b><small>9%</small></li>
+            </ul>
+          </div>
+          <figcaption class="chart__note">
+            Nearly four in ten sales dollars come from the East alone.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="panel panel--d">
+        <h2><em>Fig. 05</em> Returns rose with volume <span>Share of orders</span></h2>
+        <figure class="chart chart--returns">
+          <svg viewBox="0 0 320 160" role="img" aria-labelledby="c5t c5d">
+            <title id="c5t">Return rate by year</title>
+            <desc id="c5d">2.9 percent of orders were returned in 2019; 4.4 percent in 2020.</desc>
+
+            <g transform="rotate(-90 82 74)" fill="none" stroke-width="13">
+              <circle cx="82" cy="74" r="46" stroke="#e3dfd6"/>
+              <circle cx="82" cy="74" r="46" stroke="#E66B25" stroke-dasharray="8.4 289"/>
+            </g>
+            <text class="donut-pct" x="82" y="78" text-anchor="middle">2.9%</text>
+            <text class="donut-year" x="82" y="94" text-anchor="middle">2019</text>
+
+            <g transform="rotate(-90 238 74)" fill="none" stroke-width="13">
+              <circle cx="238" cy="74" r="46" stroke="#e3dfd6"/>
+              <circle cx="238" cy="74" r="46" stroke="#E66B25" stroke-dasharray="12.7 289"/>
+            </g>
+            <text class="donut-pct" x="238" y="78" text-anchor="middle">4.4%</text>
+            <text class="donut-year" x="238" y="94" text-anchor="middle">2020</text>
+          </svg>
+          <figcaption class="chart__note">
+            Returns rose 1.5 points as volume grew — part of why margin fell.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="panel panel--e">
+        <h2><em>Fig. 06</em> Three states lose money <span>Profit · USD</span></h2>
+        <figure class="chart">
+          <svg viewBox="0 0 520 300" role="img" aria-labelledby="c6t c6d">
+            <title id="c6t">Loss-making states</title>
+            <desc id="c6d">Texas lost 9.4 thousand dollars, Illinois 6.1 thousand, Ohio 4.7 thousand.</desc>
+
+            <line class="grid" x1="130" y1="30" x2="130" y2="240"/>
+            <line class="grid" x1="300" y1="30" x2="300" y2="240"/>
+            <line class="grid grid--base" x1="470" y1="30" x2="470" y2="240"/>
+
+            <text class="row-label" x="0" y="71">Texas</text>
+            <rect class="bar bar--neg" x="150.4" y="56" width="319.6" height="22"/>
+            <text class="bar-value" x="460" y="71" text-anchor="end">−$9.4K</text>
+
+            <text class="row-label" x="0" y="137">Illinois</text>
+            <rect class="bar bar--neg" x="262.6" y="122" width="207.4" height="22"/>
+            <text class="bar-value" x="460" y="137" text-anchor="end">−$6.1K</text>
+
+            <text class="row-label" x="0" y="203">Ohio</text>
+            <rect class="bar bar--neg" x="310.2" y="188" width="159.8" height="22"/>
+            <text class="bar-value" x="460" y="203" text-anchor="end">−$4.7K</text>
+
+            <text class="axis" x="130" y="262" text-anchor="middle">−$10K</text>
+            <text class="axis" x="300" y="262" text-anchor="middle">−$5K</text>
+            <text class="axis" x="470" y="262" text-anchor="middle">$0</text>
+          </svg>
+          <figcaption class="chart__note">
+            Losses persist at healthy volume — discounting and return costs, not weak demand.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="conclusion">
+        <p class="label">Conclusion</p>
+        <b>Growth was buying margin, not profit.</b>
+        <p>
+          Sales up 77%, margin down 5.2 points. Fix the three states and the furniture mix before
+          pushing more volume. Figures aggregated from the cleaned order table — 3,003 orders,
+          5,900 line records, 2019–2020. Regional and category splits rounded to the nearest
+          thousand dollars.
+        </p>
+      </article>
+
+    </div>
+
+    <div class="dash-foot">
+      <a class="act" href="index.html#stories">← Back to the data stories</a>
+      <a class="act act--solid" href="mailto:sarveshwarann31@gmail.com">Talk about this project <i aria-hidden="true">↗</i></a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__base" style="margin-top:0;border-top:1px solid var(--rule-strong);padding-top:16px">
+      <p>© <span id="year">2026</span> Sarveshwaran T.</p>
+      <p>Amazon store analysis — case study</p>
+      <p><a href="index.html">Portfolio index ↗</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/editorial.js"></script>
+</body>
+</html>

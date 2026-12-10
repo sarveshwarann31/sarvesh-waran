@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 756" width="960" height="756" role="img" aria-labelledby="cTitle cDesc">
+  <title id="cTitle">Illustrative sample cohort grid for a planned customer analysis</title>
+  <desc id="cDesc">A cohort retention heat grid filled with placeholder percentages, marked as an illustrative sample that has not yet been analysed.</desc>
+
+  <rect width="960" height="756" fill="#FFFFFF"/>
+
+  <g font-family="IBM Plex Mono, monospace" fill="#777777">
+    <text x="44" y="48" font-size="11" letter-spacing="2.6">PLATE 03</text>
+    <text x="916" y="48" font-size="11" letter-spacing="2.6" text-anchor="end">ILLUSTRATIVE SAMPLE</text>
+  </g>
+  <line x1="44" y1="62" x2="916" y2="62" stroke="#171717" stroke-opacity=".18"/>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.4" fill="#a8a49c">
+    <text x="44" y="108">COHORT</text>
+    <text x="300" y="108" text-anchor="middle">M0</text>
+    <text x="384" y="108" text-anchor="middle">M1</text>
+    <text x="468" y="108" text-anchor="middle">M2</text>
+    <text x="552" y="108" text-anchor="middle">M3</text>
+    <text x="636" y="108" text-anchor="middle">M4</text>
+    <text x="720" y="108" text-anchor="middle">M5</text>
+    <text x="804" y="108" text-anchor="middle">M6</text>
+  </g>
+
+  <!-- row A -->
+  <rect x="268" y="132" width="64" height="64" fill="#171717"/>
+  <rect x="352" y="132" width="64" height="64" fill="#171717" fill-opacity=".32"/>
+  <rect x="436" y="132" width="64" height="64" fill="#E66B25"/>
+  <rect x="520" y="132" width="64" height="64" fill="#171717" fill-opacity=".24"/>
+  <rect x="604" y="132" width="64" height="64" fill="#171717" fill-opacity=".22"/>
+  <rect x="688" y="132" width="64" height="64" fill="#171717" fill-opacity=".21"/>
+  <rect x="772" y="132" width="64" height="64" fill="#171717" fill-opacity=".20"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5" fill="#F5F3EE" text-anchor="middle">
+    <text x="300" y="171">100</text>
+    <text x="468" y="171">54</text>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5" fill="#171717" text-anchor="middle">
+    <text x="384" y="171">68</text>
+    <text x="552" y="171">47</text>
+    <text x="636" y="171">42</text>
+    <text x="720" y="171">39</text>
+    <text x="804" y="171">37</text>
+  </g>
+
+  <!-- row B -->
+  <rect x="268" y="212" width="64" height="64" fill="#171717"/>
+  <rect x="352" y="212" width="64" height="64" fill="#171717" fill-opacity=".33"/>
+  <rect x="436" y="212" width="64" height="64" fill="#171717" fill-opacity=".28"/>
+  <rect x="520" y="212" width="64" height="64" fill="#171717" fill-opacity=".25"/>
+  <rect x="604" y="212" width="64" height="64" fill="#171717" fill-opacity=".23"/>
+  <rect x="688" y="212" width="64" height="64" fill="#171717" fill-opacity=".22"/>
+  <text x="300" y="251" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F5F3EE" text-anchor="middle">100</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5" fill="#171717" text-anchor="middle">
+    <text x="384" y="251">71</text>
+    <text x="468" y="251">58</text>
+    <text x="552" y="251">50</text>
+    <text x="636" y="251">45</text>
+    <text x="720" y="251">41</text>
+  </g>
+
+  <!-- row C -->
+  <rect x="268" y="292" width="64" height="64" fill="#171717"/>
+  <rect x="352" y="292" width="64" height="64" fill="#171717" fill-opacity=".30"/>
+  <rect x="436" y="292" width="64" height="64" fill="#171717" fill-opacity=".26"/>
+  <rect x="520" y="292" width="64" height="64" fill="#171717" fill-opacity=".24"/>
+  <rect x="604" y="292" width="64" height="64" fill="#171717" fill-opacity=".23"/>
+  <text x="300" y="331" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F5F3EE" text-anchor="middle">100</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5" fill="#171717" text-anchor="middle">
+    <text x="384" y="331">64</text>
+    <text x="468" y="331">52</text>
+    <text x="552" y="331">46</text>
+    <text x="636" y="331">43</text>
+  </g>
+
+  <!-- row D -->
+  <rect x="268" y="372" width="64" height="64" fill="#171717"/>
+  <rect x="352" y="372" width="64" height="64" fill="#171717" fill-opacity=".32"/>
+  <rect x="436" y="372" width="64" height="64" fill="#171717" fill-opacity=".27"/>
+  <rect x="520" y="372" width="64" height="64" fill="#171717" fill-opacity=".24"/>
+  <text x="300" y="411" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F5F3EE" text-anchor="middle">100</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5" fill="#171717" text-anchor="middle">
+    <text x="384" y="411">69</text>
+    <text x="468" y="411">55</text>
+    <text x="552" y="411">48</text>
+  </g>
+
+  <!-- row E -->
+  <rect x="268" y="452" width="64" height="64" fill="#171717"/>
+  <rect x="352" y="452" width="64" height="64" fill="#171717" fill-opacity=".33"/>
+  <rect x="436" y="452" width="64" height="64" fill="#171717" fill-opacity=".28"/>
+  <text x="300" y="491" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F5F3EE" text-anchor="middle">100</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5" fill="#171717" text-anchor="middle">
+    <text x="384" y="491">72</text>
+    <text x="468" y="491">59</text>
+  </g>
+
+  <!-- row F -->
+  <rect x="268" y="532" width="64" height="64" fill="#171717"/>
+  <rect x="352" y="532" width="64" height="64" fill="#171717" fill-opacity=".35"/>
+  <text x="300" y="571" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F5F3EE" text-anchor="middle">100</text>
+  <text x="384" y="571" font-family="IBM Plex Mono, monospace" font-size="10" fill="#171717" text-anchor="middle">75</text>
+
+  <!-- row labels -->
+  <g font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.4" fill="#777777" text-anchor="end">
+    <text x="248" y="170">A</text>
+    <text x="248" y="250">B</text>
+    <text x="248" y="330">C</text>
+    <text x="248" y="410">D</text>
+    <text x="248" y="490">E</text>
+    <text x="248" y="570">F</text>
+  </g>
+
+  <!-- heat legend -->
+  <g>
+    <rect x="44" y="616" width="12" height="12" fill="#171717" fill-opacity=".08"/>
+    <rect x="62" y="616" width="12" height="12" fill="#171717" fill-opacity=".17"/>
+    <rect x="80" y="616" width="12" height="12" fill="#171717" fill-opacity=".26"/>
+    <rect x="98" y="616" width="12" height="12" fill="#171717" fill-opacity=".35"/>
+    <rect x="116" y="616" width="12" height="12" fill="#171717" fill-opacity=".44"/>
+  </g>
+  <text x="142" y="626" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing="1.4" fill="#a8a49c">RETENTION — LOW TO HIGH</text>
+
+  <g font-family="IBM Plex Mono, monospace" fill="#777777" font-size="9.5" letter-spacing="1.4">
+    <text x="44" y="660">PERCENT OF ORIGINAL COHORT</text>
+    <text x="916" y="660" text-anchor="end">SAMPLE PERCENTAGES · NOT YET ANALYSED</text>
+  </g>
+  <line x1="44" y1="678" x2="916" y2="678" stroke="#171717" stroke-opacity=".14"/>
+
+  <g font-family="Archivo, Helvetica, Arial, sans-serif" fill="#171717" font-size="14" font-weight="700" letter-spacing="1.2">
+    <text x="44" y="714">REPEAT PURCHASE</text>
+  </g>
+</svg>
