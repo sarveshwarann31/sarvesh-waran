@@ -92,7 +92,7 @@
   }
 
   /* ------------------------------------------------ active nav on scroll */
-  var sectionIds = ['about', 'expertise', 'work', 'stories', 'contact'];
+  var sectionIds = ['about', 'expertise', 'work', 'stories', 'internship', 'contact'];
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav__links a'));
 
   function markActive(id) {
