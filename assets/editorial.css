@@ -1441,6 +1441,35 @@ html.is-locked { overflow: hidden; }
 }
 .mix-row.neg b { color: var(--orange); }
 
+/* Supplies is a sub-category of Office supplies, so it is indented and dimmed:
+   it annotates the mix, it does not join the category total. */
+.mix-row.sub { margin-top: -7px; }
+.mix-row.sub span.k { padding-left: 12px; color: #8d8a83; }
+.mix-row.sub .mix-track { height: 8px; }
+.mix-row.sub .mix-fill { background: rgba(230, 107, 37, .55); }
+
+.mix-total {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 2px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(245, 243, 238, .22);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #8d8a83;
+}
+.mix-total b {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .02em;
+  color: var(--paper);
+  font-variant-numeric: tabular-nums;
+}
+.mix-total small { margin-left: auto; font-size: 8.5px; color: #8d8a83; }
+
 .slide-read {
   margin-top: clamp(18px, 2.2vw, 26px);
   padding-top: 16px;
