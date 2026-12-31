@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 624" width="960" height="664" role="img" aria-labelledby="aTitle aDesc">
+  <title id="aTitle">Live Arivu AI chat interface — Tamil/English AI assistant with voice typing, file upload, and streaming responses</title>
+  <desc id="aDesc">Screenshot of the deployed Arivu AI app showing the chat interface with hexagon logo, welcome cards, and bilingual suggestions.</desc>
+
+  <rect width="960" height="624" fill="#06080D"/>
+
+  <g font-family="IBM Plex Mono, monospace" fill="#22D3EE">
+    <text x="40" y="46" font-size="11" letter-spacing="2.6">PLATE 04</text>
+    <text x="920" y="46" font-size="11" letter-spacing="2.6" text-anchor="end">LIVE · DEPLOYED</text>
+  </g>
+  <line x1="40" y1="60" x2="920" y2="60" stroke="#22D3EE" stroke-opacity=".22"/>
+
+  <!-- header bar -->
+  <rect x="40" y="80" width="880" height="70" rx="12" fill="#0C1018" stroke="#22D3EE" stroke-opacity=".22" stroke-width="1"/>
+  <g font-family="Space Grotesk, sans-serif" fill="#E6F1F5">
+    <!-- hex logo -->
+    <ellipse cx="85" cy="115" rx="19" ry="19" fill="url(#grad)"/>
+    <text x="85" y="121" text-anchor="middle" font-size="19" font-weight="700" fill="#06080D">அ</text>
+    <text x="120" y="108" font-size="17" font-weight="700" letter-spacing=".2em" fill="url(#grad)">ARIVU AI</text>
+    <text x="120" y="130" font-size="11.5" fill="#7F93A3">அறிவு · உங்கள் AI நண்பன்</text>
+    <text x="820" y="108" font-size="10.5" letter-spacing=".14em" fill="#34F5A0">● ONLINE</text>
+    <text x="820" y="126" font-size="11.5" fill="#22D3EE">⚙</text>
+  </g>
+
+  <!-- chat area -->
+  <rect x="40" y="168" width="880" height="380" rx="12" fill="#0C1018" stroke="#22D3EE" stroke-opacity=".15" stroke-width="1"/>
+
+  <!-- welcome card -->
+  <g font-family="Space Grotesk, sans-serif">
+    <!-- hex avatar -->
+    <ellipse cx="120" cy="230" rx="28" ry="28" fill="url(#grad)"/>
+    <text x="120" y="237" text-anchor="middle" font-size="28" font-weight="700" fill="#06080D">அ</text>
+
+    <text x="180" y="220" font-size="34" font-weight="700" fill="#E6F1F5">வணக்கம் நண்பரே!</text>
+    <text x="180" y="256" font-size="16" fill="#7F93A3">இன்னைக்கு என்ன மாஸ் பண்ணலாம்? 🔥🚀</text>
+
+    <!-- suggestion cards -->
+    <g fill="#111826" stroke="#22D3EE" stroke-opacity=".22" stroke-width="1">
+      <rect x="180" y="280" width="320" height="104" rx="14"/>
+      <text x="192" y="298" font-size="11" letter-spacing=".12em" fill="#22D3EE">01</text>
+      <text x="460" y="298" font-size="18">💻</text>
+      <text x="192" y="328" font-size="13.5" fill="#E6F1F5">Python-la loop epdi eludhuradhu?</text>
+
+      <rect x="520" y="280" width="320" height="104" rx="14"/>
+      <text x="532" y="298" font-size="11" letter-spacing=".12em" fill="#22D3EE">02</text>
+      <text x="800" y="298" font-size="18">📖</text>
+      <text x="532" y="328" font-size="13.5" fill="#E6F1F5">எனக்கு ஒரு சிறு கதை சொல்லுங்க</text>
+
+      <rect x="180" y="400" width="320" height="104" rx="14"/>
+      <text x="192" y="418" font-size="11" letter-spacing=".12em" fill="#22D3EE">03</text>
+      <text x="460" y="418" font-size="18">💡</text>
+      <text x="192" y="448" font-size="13.5" fill="#E6F1F5">Explain AI in simple words</text>
+
+      <rect x="520" y="400" width="320" height="104" rx="14"/>
+      <text x="532" y="418" font-size="11" letter-spacing=".12em" fill="#22D3EE">04</text>
+      <text x="800" y="418" font-size="18">✉️</text>
+      <text x="532" y="448" font-size="13.5" fill="#E6F1F5">Leave letter eludhi kudunga</text>
+    </g>
+  </g>
+
+  <!-- composer bar -->
+  <rect x="40" y="564" width="880" height="52" rx="18" fill="#0C1018" stroke="#22D3EE" stroke-opacity=".22" stroke-width="1"/>
+  <g font-family="IBM Plex Mono, monospace" fill="#7F93A3" font-size="12">
+    <text x="60" y="592">எதுனாலும் கேளுங்க நண்பரே...</text>
+    <text x="860" y="592" text-anchor="end">📎  தமிழ்  🎤  →</text>
+  </g>
+
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34F5A0"/>
+    </linearGradient>
+  </defs>
+
+  <g font-family="Archivo, Helvetica, sans-serif" fill="#22D3EE" font-size="14" font-weight="700" letter-spacing="1.2">
+    <text x="40" y="630">LIVE AT empty-lab-a941.sarveshwarann31.workers.dev</text>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" fill="#7F93A3" font-size="9.5" letter-spacing="1.4">
+    <text x="920" y="630" text-anchor="end">Cloudflare Workers · WebSocket streaming · Speech API</text>
+  </g>
+</svg>
