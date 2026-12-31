@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 624" width="960" height="664" role="img" aria-labelledby="aTitle aDesc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 654" width="960" height="624" role="img" aria-labelledby="aTitle aDesc">
   <title id="aTitle">Live Arivu AI chat interface — Tamil/English AI assistant with voice typing, file upload, and streaming responses</title>
   <desc id="aDesc">Screenshot of the deployed Arivu AI app showing the chat interface with hexagon logo, welcome cards, and bilingual suggestions.</desc>
 
-  <rect width="960" height="624" fill="#06080D"/>
+  <rect width="960" height="654" fill="#06080D"/>
 
   <g font-family="IBM Plex Mono, monospace" fill="#22D3EE">
     <text x="40" y="46" font-size="11" letter-spacing="2.6">PLATE 04</text>
@@ -73,9 +73,9 @@
   </defs>
 
   <g font-family="Archivo, Helvetica, sans-serif" fill="#22D3EE" font-size="14" font-weight="700" letter-spacing="1.2">
-    <text x="40" y="630">LIVE AT empty-lab-a941.sarveshwarann31.workers.dev</text>
+    <text x="40" y="639">LIVE AT empty-lab-a941.sarveshwarann31.workers.dev</text>
   </g>
   <g font-family="IBM Plex Mono, monospace" fill="#7F93A3" font-size="9.5" letter-spacing="1.4">
-    <text x="920" y="630" text-anchor="end">Cloudflare Workers · WebSocket streaming · Speech API</text>
+    <text x="920" y="639" text-anchor="end">Cloudflare Workers · WebSocket streaming · Speech API</text>
   </g>
 </svg>
